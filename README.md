@@ -4,6 +4,11 @@ End-to-end analytics platform to monitor advisor workflows, surface bottlenecks,
 
 ![Snowflake Dashboard Overview](project/docs/images/snowflake_dashboard_overview.png)
 
+## Live dashboard
+
+- Snowsight dashboard: [Advisor Workflow Optimization Engine | Snowflake Native](https://app.snowflake.com/us-east-1/ugc14831/#/advisor-workflow-optimization-engine-snowflake-native-dHelYTcYw)
+- Note: Snowflake sign-in and account access are required to view this dashboard.
+
 ## Why this project matters
 
 Advisor operations (onboarding, trade, support, compliance) are often delayed by manual processes, queue backlogs, and repeated failures. This solution turns raw task events into actionable KPIs and insights so operations teams can reduce turnaround time and improve advisor productivity.
